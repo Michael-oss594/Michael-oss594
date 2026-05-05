@@ -1,16 +1,46 @@
-# 💫 Hi 👋, I'm Michael Olayinka
-**A passionate Backend Engineer from Nigeria**
+# Hi, I'm Michael Akeem Olayinka 👋
 
-Email Me 👉 ✉️ **oolayinka29@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+## 🚀 Backend Engineer (Node.js | Express | MongoDB)
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
-- 😄 **Pronouns:** Michael Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+I build secure, scalable backend systems and full-stack applications with real-world features like authentication, payments, and API design.
+
+---
+
+### 🔧 Tech Stack
+- **Backend:** Node.js, Express.js, FastAPI
+- **Databases:** MongoDB, PostgreSQL, Redis
+- **Frontend:** React, TailwindCSS, Vite
+- **Mobile:** React Native, Flutter
+- **Tools:** GitHub, Postman, NPM, Yarn
+
+---
+
+### 💼 What I Do
+- Build RESTful APIs
+- Implement JWT Authentication & Authorization
+- Design scalable backend architecture
+- Integrate payment systems (Stripe)
+- Deploy applications (Render, Vercel, Netlify)
+
+---
+
+### 📌 Featured Projects
+Check my pinned repositories below 👇
+
+---
+
+### 🌐 Portfolio
+https://portfolio-smoky-two-38.vercel.app/
+
+---
+
+### 📫 Contact Me
+- Email: oolayinka29@gmail.com
+- Phone: +234 7057251707
+
+---
+
+⭐ I’m open to entry-level backend engineering roles (remote or on-site)
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/michael.olayinka.16547) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mikky1voice) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/michael-olayinka-034a66179?utm_source=share_via&utm_content=profile&utm_medium=member_android) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Mikkybrave) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:oolayinka29@gmail.com) 
 
